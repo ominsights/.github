@@ -15,6 +15,6 @@ Start here for local development:
 | `om-insights-context-engine` | AI orchestration | 8000 | shared, MongoDB, Redis, MCP |
 | `om-insights-mcp-servers` | Tool execution | 8001 | shared, MongoDB |
 | `om-insights-file-processing` | Document processing | 8002 local | shared, MongoDB, S3/local storage |
-| `om-insights-admin-portal-ui` | Angular frontend | 4200 | Business Service API |
+| `om-insights-ui` | Angular frontend | 4200 | Business Service API |
 | `om-insights-infra` | CDK infrastructure | - | AWS account |
 | `ominsights-docs` | Developer onboarding docs | - | GitHub org access |
